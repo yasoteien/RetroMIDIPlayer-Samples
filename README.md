@@ -30,7 +30,18 @@ Samples of WRD and RMP made with Retro MIDI Player 1.8. The music, lyrics, pictu
 
 `RMP_PageMekureba` also plays in rmp-jukebox, included in the [SD image for the Pomera DM250](https://github.com/yasoteien/pomera-dm250-image/releases/latest). The video is decoded by the RK3128 hardware decoder.
 
-RMP の再生には macOS 版 1.8 以降が要ります。 / RMP needs the macOS app 1.8 or later.
+### RMP を再生できるアプリ / Apps that play RMP
+
+| アプリ / App | 必要な版 / Version |
+|---|---|
+| Retro MIDI Player（macOS） | 1.8.0 以降 / or later |
+| Retro MIDI Player Mobile（iPhone・iPad） | 1.7.0 以降 / or later |
+| Logic Pro・GarageBand（Mac、Audio Unit） | Retro MIDI Player 2.0.0 以降 / or later |
+| Cubase（Mac） | 2.0.0 以降と [VST3 ラッパー / wrapper](https://github.com/yasoteien/RetroMIDIPlayer-VST3Wrapper) |
+
+DAW では、曲を開いた後に「画面」タブの「台本のフォルダを取り込む…」で、曲のフォルダを選びます。伴奏は内蔵の GS 互換音源で鳴ります。
+
+In a DAW, open the song, then import its folder from the plug-in's screen tab. The backing plays on the built-in GS-compatible synth.
 
 ## 利用条件 / License
 
