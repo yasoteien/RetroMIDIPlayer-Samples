@@ -26,18 +26,18 @@ Samples of WRD and RMP made with Retro MIDI Player 1.8. The music, lyrics, pictu
 
 ### ポメラ DM250 で再生する / On the Pomera DM250
 
-`RMP_PageMekureba` は、[ポメラ DM250 用の SD イメージ](https://github.com/yasoteien/pomera-dm250-image/releases/latest)に入っている rmp-jukebox でも再生できます。動画は RK3128 の動画デコーダーで復号します。
+`RMP_PageMekureba` は、[ポメラ DM250 用の SD イメージ](https://github.com/yasoteien/pomera-dm250-image/releases/latest)に入っている rmp-jukebox でも再生できます。動画は RK3128 の動画デコーダーでデコードします。
 
 `RMP_PageMekureba` also plays in rmp-jukebox, included in the [SD image for the Pomera DM250](https://github.com/yasoteien/pomera-dm250-image/releases/latest). The video is decoded by the RK3128 hardware decoder.
 
 ### RMP を再生できるアプリ / Apps that play RMP
 
-| アプリ / App | 必要な版 / Version |
+| アプリ / App | 必要なバージョン / Version |
 |---|---|
 | Retro MIDI Player（macOS） | 1.8.0 以降 / or later |
 | Retro MIDI Player Mobile（iPhone・iPad） | 1.7.0 以降 / or later |
 | Logic Pro・GarageBand（Mac、Audio Unit） | Retro MIDI Player 2.0.0 以降 / or later |
-| Cubase（Mac） | 2.0.0 以降と [VST3 ラッパー / wrapper](https://github.com/yasoteien/RetroMIDIPlayer-VST3Wrapper) |
+| Cubase（Mac） | Retro MIDI Player 2.0.0 以降と [VST3 ラッパー](https://github.com/yasoteien/RetroMIDIPlayer-VST3Wrapper) / Retro MIDI Player 2.0.0 or later and the [VST3 wrapper](https://github.com/yasoteien/RetroMIDIPlayer-VST3Wrapper) |
 
 DAW では、曲を開いた後に「画面」タブの「台本のフォルダを取り込む…」で、曲のフォルダを選びます。伴奏は内蔵の GS 互換音源で鳴ります。
 
